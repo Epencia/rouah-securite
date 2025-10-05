@@ -12,14 +12,17 @@ const Tab = createBottomTabNavigator();
 
 const CustomHeader = () => {
   return (
-    <View style={styles.headerContainer}>
-      <View style={styles.headerLeft}>
-        <Image source={require('../assets/logo-original.png')} resizeMode="contain" style={styles.avatarImg} />
-        <Text style={styles.headerTitle}>Rouah</Text>
-      </View>
+    <View style={styles.headerLeft}>
+      <Image 
+        source={require('../assets/logo-original.png')} 
+        resizeMode="contain" 
+        style={styles.avatarImg} 
+      />
+      <Text style={styles.headerTitle}>Rouah</Text>
     </View>
   );
 };
+
 
 export default function BottomTabs() {
   return (
@@ -28,7 +31,7 @@ export default function BottomTabs() {
       screenOptions={({ navigation }) => ({
         tabBarActiveTintColor: '#fa4447',
         tabBarInactiveTintColor: '#414d63',
-        headerTitle: () => <CustomHeader />,
+        headerLeft: () => <CustomHeader />,
         headerRight: () => (
           <TouchableOpacity 
             onPress={() => navigation.navigate('Déconnexion')}
@@ -40,18 +43,24 @@ export default function BottomTabs() {
       })}
     >
       {/* Vos écrans Tab.Screen restent inchangés */}
-      <Tab.Screen
-        name="Accueil"
-        component={Accueil}
-        options={{
-          tabBarIcon: ({ color }) => <Icon name="home" color={color} size={26} />,
-        }}
-      />
+   <Tab.Screen
+  name="Accueil"
+  component={Accueil}
+  options={{
+    headerTitle: '',
+    tabBarLabel: "Hôte",
+    tabBarIcon: ({ color }) => (
+      <Icon name="home" color={color} size={26} />
+    ),
+  }}
+/>
+
 
       <Tab.Screen
         name="Annonces"
         component={Annonces}
         options={{
+          headerTitle: '',
           tabBarIcon: ({ color }) => <Icon name="list-alt" color={color} size={26} />,
         }}
       />
@@ -60,6 +69,7 @@ export default function BottomTabs() {
   name="Publier"
   component={EditionAnnonce}
   options={({ navigation, route }) => ({
+    headerTitle: '',
     tabBarLabel: '',
     tabBarButton: (props) => {
       const isFocused = navigation.isFocused();
@@ -82,18 +92,20 @@ export default function BottomTabs() {
 />
 
       <Tab.Screen
-        name="Sécurité"
+        name="Offices"
         component={SuiviFamille}
         options={{
+          headerTitle: '',
           tabBarIcon: ({ color }) => <Icon name="collections" color={color} size={26} />,
         }}
       />
 
       <Tab.Screen
-        name="Services"
+        name="Recherche"
         component={MenuPrincipal}
         options={{
-          tabBarIcon: ({ color }) => <Icon name="apps" color={color} size={26} />,
+          headerTitle: '',
+          tabBarIcon: ({ color }) => <Icon name="search" color={color} size={26} />,
         }}
       />
     </Tab.Navigator>

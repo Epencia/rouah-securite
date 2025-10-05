@@ -208,10 +208,10 @@ if (!matricule) {
         </View>
 
         <View style={styles.inputGroup}>
-          <Text style={styles.label}>Nombre de clients *</Text>
+          <Text style={styles.label}>Audiences *</Text>
           <TextInput
             style={styles.input}
-            placeholder="Entrez le nombre de clients (min: 1)"
+            placeholder="Entrez le nombre de personnes (min: 1)"
             value={quantite}
             onChangeText={(text) => {
               const num = parseInt(text, 10);

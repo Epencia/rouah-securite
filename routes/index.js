@@ -34,6 +34,12 @@ import CodeSecurite from '../screens/code-securite';
 import EditionFamille from '../screens/edition-famille';
 import EditionZone from '../screens/edition-zone';
 import EmergencyDetectionScreen from '../navigation/EmergencyDetectionScreen';
+import ControleAcces from '../screens/controle-acces';
+import Authentification2FA from '../screens/authentification-2fa';
+import ControleAccesListe from '../screens/controle-acces-liste';
+import ListeAppareils from '../screens/liste-appareils';
+import DeclarationAppareils from '../screens/declaration-appareils';
+import RegistreControle from '../screens/registre-controle';
 
 
 
@@ -76,6 +82,12 @@ const Routes = () => {
           <Stack.Screen name='Paiement UVE' component={PaiementInitial} options={{headerShown: true}}/>
           <Stack.Screen name='BackgroundManager' component={BackgroundManager} options={{headerShown: true}}/>
           <Stack.Screen name='Code de securite' component={CodeSecurite} options={{headerShown: true}}/>
+          <Stack.Screen name="Controle d'acces" component={ControleAcces} options={{headerShown: true}}/>
+          <Stack.Screen name="Liste controle d'acces" component={ControleAccesListe} options={{headerShown: true}}/>
+          <Stack.Screen name="Authentification 2FA" component={Authentification2FA} options={{headerShown: true}}/>
+          <Stack.Screen name="Declaration des appareils" component={DeclarationAppareils} options={{headerShown: true}}/>
+          <Stack.Screen name="Liste des appareils" component={ListeAppareils} options={{headerShown: true}}/>
+          <Stack.Screen name="Registre de controle" component={RegistreControle} options={{headerShown: true}}/>
           <Stack.Screen name='Déconnexion' component={Deconnexion} options={{headerShown: true}}/>
           <Stack.Screen name='EmergencyService' component={EmergencyDetectionScreen} options={{headerShown: true, title: 'Protection SOS'}}
         />

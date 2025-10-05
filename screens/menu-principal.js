@@ -80,12 +80,40 @@ const data = [
     libelle: "Signaler la présence des esprits",
     src : "Detecteur paranormal"
   },
-    {
+  {
+    id: '13',
+    image: 'pencil-box-outline',
+    titre: "DÉCLARATION D'UN APPAREIL",
+    libelle: "Enregistrer vos appareils",
+    src : 'Declaration des appareils'
+  },
+  {
+    id: '14',
+    image: 'devices',
+    titre: "MES APPAREILS",
+    libelle: "Liste de mes appareils",
+    src : 'Liste des appareils'
+  },
+  {
+    id: '15',
+    image: 'account-multiple-plus-outline',
+    titre: 'REGISTRE DE CONTROLE',
+    libelle: "Vérifier les données d'un appareil",
+    src : 'Registre de controle'
+  },
+      {
     id: '12',
     image: 'access-point-network',
     titre: "ACTIVATION ARRIÈRE-PLAN",
     libelle: "Activer en arrière-plan la position",
     src : "EmergencyService"
+  },
+   {
+    id: '16',
+    image: 'access-point-network',
+    titre: "TEST",
+    libelle: "Activer en arrière-plan la position",
+    src : "Contacts"
   },
 ];
 

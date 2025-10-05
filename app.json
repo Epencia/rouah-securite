@@ -46,7 +46,10 @@
               "host": "*"
             }
           ],
-          "category": ["BROWSABLE", "DEFAULT"]
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
         }
       ],
       "edgeToEdgeEnabled": true,
@@ -110,7 +113,9 @@
         {
           "motionPermission": "Cette application a besoin d'accéder à vos capteurs de mouvement pour détecter les situations d'urgence."
         }
-      ]
+      ],
+      "expo-secure-store",
+      "expo-font"
     ],
     "notification": {
       "icon": "./assets/favicon.png",
